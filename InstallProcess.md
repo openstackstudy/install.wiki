@@ -1,8 +1,8 @@
 # Install Process
-## Virtual Box install
+## Virtual Box 설치
    * 특이사항 없음
 
-## Ubuntu install
+## Ubuntu Linux 설치
 ### root 계정 로그인 방법
      sudo passwd root
      [sudo] password for devstack:

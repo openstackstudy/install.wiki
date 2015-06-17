@@ -1,7 +1,7 @@
 #Welcome to the DevStack Installation.
 
-## Environment
-## Download
-## Install Process
-## Check Point
-## Know-How
+## 1. Environment
+## 2. Download
+## 3. Install Process
+## 4. Check Point
+## 5. Know-How
